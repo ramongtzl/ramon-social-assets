@@ -1,9 +1,9 @@
 {
-  "checked": "2026-11-24",
-  "reels_queued": 68,
-  "reels_through": "2027-02-13",
+  "checked": "2026-12-01",
+  "reels_queued": 63,
+  "reels_through": "2027-02-20",
   "reel_weeks_left": 11.6,
-  "image_posts_queued": 993,
-  "assets_mb": 598.7,
-  "pruned_this_run": 9
+  "image_posts_queued": 960,
+  "assets_mb": 582.2,
+  "pruned_this_run": 7
 }
