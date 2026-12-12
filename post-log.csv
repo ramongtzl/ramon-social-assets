@@ -2857,3 +2857,8 @@ run_at_pacific,post_id,account,series,ref,media_id,status,detail
 2026-12-12T09:02:28.852495-07:00,bs-13-p3-es,fb:414239392030697,Blog Series ES,Blog 13 Part 3,414239392030697_122236195430048227,ok,
 2026-12-12T09:02:28.852495-07:00,bs-13-p3-es,li:person,Blog Series ES,Blog 13 Part 3,urn:li:share:7537547505039949824,ok,
 2026-12-12T09:02:28.852495-07:00,bs-13-p3-es,threads,Blog Series ES,Blog 13 Part 3,,error,"HTTP 400: {""error"":{""message"":""The requested resource does not exist"",""code"":24,""type"":""OAuthException"",""error_subcode"":4279009,""is_transient"":false,""error_user_msg"":""The media with id 17935450068424903 cannot be found."",""error_user_title"":""Media Not Found"",""fbtrace_id"":""Av76xsCLZt0sg7knsjqSZRl""}}"
+2026-12-12T10:02:30.032618-07:00,bs-13-p3-es,threads,Blog Series ES,Blog 13 Part 3,17946797667383616,ok,
+2026-12-12T10:02:30.032618-07:00,re-en-day-29,ig:ramonhouses,RE Single EN,Day 29,18113625199924441,ok,
+2026-12-12T10:02:30.032618-07:00,re-en-day-29,fb:414239392030697,RE Single EN,Day 29,414239392030697_122236199444048227,ok,
+2026-12-12T10:02:30.032618-07:00,re-en-day-29,li:person,RE Single EN,Day 29,urn:li:share:7537562666974851072,ok,
+2026-12-12T10:02:30.032618-07:00,re-en-day-29,threads,RE Single EN,Day 29,18214071703369815,ok,
