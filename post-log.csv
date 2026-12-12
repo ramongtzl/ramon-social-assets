@@ -2853,3 +2853,7 @@ run_at_pacific,post_id,account,series,ref,media_id,status,detail
 2026-12-11T19:02:36.329790-07:00,r2b-day-103,fb:543998318793132,Round 2b,Day 103,543998318793132_122190149864716289,ok,
 2026-12-12T07:02:29.570293-07:00,r2-day-104,ig:growthwealth,Round 2,Day 104,17971223757212697,ok,
 2026-12-12T07:02:29.570293-07:00,r2-day-104,fb:543998318793132,Round 2,Day 104,543998318793132_122190200252716289,ok,
+2026-12-12T09:02:28.852495-07:00,bs-13-p3-es,ig:ramonhouses,Blog Series ES,Blog 13 Part 3,18096722120212202,ok,
+2026-12-12T09:02:28.852495-07:00,bs-13-p3-es,fb:414239392030697,Blog Series ES,Blog 13 Part 3,414239392030697_122236195430048227,ok,
+2026-12-12T09:02:28.852495-07:00,bs-13-p3-es,li:person,Blog Series ES,Blog 13 Part 3,urn:li:share:7537547505039949824,ok,
+2026-12-12T09:02:28.852495-07:00,bs-13-p3-es,threads,Blog Series ES,Blog 13 Part 3,,error,"HTTP 400: {""error"":{""message"":""The requested resource does not exist"",""code"":24,""type"":""OAuthException"",""error_subcode"":4279009,""is_transient"":false,""error_user_msg"":""The media with id 17935450068424903 cannot be found."",""error_user_title"":""Media Not Found"",""fbtrace_id"":""Av76xsCLZt0sg7knsjqSZRl""}}"
