@@ -3065,3 +3065,4 @@ run_at_pacific,post_id,account,series,ref,media_id,status,detail
 2026-12-22T14:02:23.451143-07:00,bs-15-p1-en,fb:414239392030697,Blog Series EN,Blog 15 Part 1,414239392030697_122236961402048227,ok,
 2026-12-22T14:02:23.451143-07:00,bs-15-p1-en,li:person,Blog Series EN,Blog 15 Part 1,urn:li:share:7541246858346729472,ok,
 2026-12-22T14:02:23.451143-07:00,bs-15-p1-en,threads,Blog Series EN,Blog 15 Part 1,,error,"HTTP 400: {""error"":{""message"":""The requested resource does not exist"",""code"":24,""type"":""OAuthException"",""error_subcode"":4279009,""is_transient"":false,""error_user_msg"":""The media with id 17936992842424903 cannot be found."",""error_user_title"":""Media Not Found"",""fbtrace_id"":""AiGUV4qOzyRcVBKWLvYonXH""}}"
+2026-12-22T15:02:27.889427-07:00,bs-15-p1-en,threads,Blog Series EN,Blog 15 Part 1,18140151268708122,ok,
