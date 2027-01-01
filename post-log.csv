@@ -3257,3 +3257,7 @@ run_at_pacific,post_id,account,series,ref,media_id,status,detail
 2027-01-01T11:02:21.543849-07:00,reel-en-w18a,fb:414239392030697,Reel EN,w18a,2435374467286663,ok,
 2027-01-01T11:02:21.543849-07:00,reel-en-w18a,threads,Reel EN,w18a,18123972806603348,ok,
 2027-01-01T11:02:21.543849-07:00,reel-en-w18a,yt,Reel EN,w18a,g8gbgoADnIk,ok,
+2027-01-01T12:02:19.967684-07:00,rq-11-en,ig:ramonhouses,RE Quote EN,Card 11,,error,"HTTP 400: {""error"":{""message"":""The requested resource does not exist"",""code"":24,""type"":""OAuthException"",""error_subcode"":2207006,""is_transient"":false,""error_user_msg"":""The media with 18,476,328,592,190,689 cannot be found."",""error_user_title"":""Media Not Found"",""fbtrace_id"":""AjqHR0TeRyghE1oCM8PO7_D""}}"
+2027-01-01T12:02:19.967684-07:00,rq-11-en,fb:414239392030697,RE Quote EN,Card 11,414239392030697_122237721776048227,ok,
+2027-01-01T12:02:19.967684-07:00,rq-11-en,li:person,RE Quote EN,Card 11,urn:li:share:7544840490244915200,ok,
+2027-01-01T12:02:19.967684-07:00,rq-11-en,threads,RE Quote EN,Card 11,18146419165712170,ok,
